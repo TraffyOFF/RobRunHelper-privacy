@@ -1,6 +1,6 @@
 # Rob Run Helper: your data
 
-[Français](fr.md)
+[Français](fr.md) · [Terms of use](terms-en.md)
 
 Rob Run Helper is a free Discord bot for ROB RUN players. It is unofficial and not affiliated with Discord or the makers of the game.
 
