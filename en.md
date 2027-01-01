@@ -14,7 +14,7 @@ Rob Run Helper is a free Discord bot for ROB RUN players. It is unofficial and n
 - **"Work out my sentence" and "Larry's plans"**: what you enter there.
 - **Each server's settings**: language, chosen channels and roles.
 
-The bot does not read channel messages. Screenshots sent with "Read my stash" are read and then forgotten, never saved.
+The bot does not read channel messages. It holds the latest lines of its own log in memory, without saving them: if anyone other than the server owner deletes one, the bot puts it back. Screenshots sent with "Read my stash" are read and then forgotten, never saved.
 
 ## Who can see it
 

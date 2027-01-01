@@ -14,7 +14,7 @@ Rob Run Helper est un bot Discord gratuit pour les joueurs de ROB RUN. Il n'est 
 - **« Ma peine » et « Plans de Larry »** : ce que tu y notes.
 - **Les réglages de chaque serveur** : la langue, les salons et les rôles choisis.
 
-Le bot ne lit pas les messages des salons. Les captures de « Lire mon coffre » sont lues puis oubliées, jamais enregistrées.
+Le bot ne lit pas les messages des salons. Il garde en mémoire, sans les enregistrer, les dernières lignes de son propre journal : si quelqu'un d'autre que le propriétaire du serveur en efface une, il la remet. Les captures de « Lire mon coffre » sont lues puis oubliées, jamais enregistrées.
 
 ## Qui peut le voir
 
