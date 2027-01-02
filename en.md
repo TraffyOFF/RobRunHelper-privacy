@@ -4,7 +4,7 @@
 
 Rob Run Helper is a free Discord bot for ROB RUN players. It is unofficial and not affiliated with Discord or the makers of the game.
 
-*Last updated: December 30, 2026.*
+*Last updated: January 2, 2027.*
 
 ## What the bot keeps
 
@@ -13,6 +13,7 @@ Rob Run Helper is a free Discord bot for ROB RUN players. It is unofficial and n
 - **"My base"**: your production equipment.
 - **"Work out my sentence" and "Larry's plans"**: what you enter there.
 - **Each server's settings**: language, chosen channels and roles.
+- **Roles given automatically, if the server uses them**: your ID and the role, so you don't get it again if you remove it. The bot then asks Discord for the list of members and their roles, without saving it.
 
 The bot does not read channel messages. It holds the latest lines of its own log in memory, without saving them: if anyone other than the server owner deletes one, the bot puts it back. Screenshots sent with "Read my stash" are read and then forgotten, never saved.
 
@@ -34,6 +35,7 @@ Nothing is sold and nothing is used for advertising.
 | "Work out my sentence" and "Larry's plans" | 14 days without opening them |
 | "My base" | 90 days without using it |
 | A server's settings | 30 days after the bot leaves |
+| Roles given automatically | Until you leave the server |
 | Backups | The last 30, one per day |
 | Log messages | Until server staff delete them |
 

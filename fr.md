@@ -4,7 +4,7 @@
 
 Rob Run Helper est un bot Discord gratuit pour les joueurs de ROB RUN. Il n'est pas officiel et n'a aucun lien avec Discord ni avec les créateurs du jeu.
 
-*Mis à jour le 30 décembre 2026.*
+*Mis à jour le 2 janvier 2027.*
 
 ## Ce que le bot garde
 
@@ -13,6 +13,7 @@ Rob Run Helper est un bot Discord gratuit pour les joueurs de ROB RUN. Il n'est 
 - **« Ma base »** : ton équipement de production.
 - **« Ma peine » et « Plans de Larry »** : ce que tu y notes.
 - **Les réglages de chaque serveur** : la langue, les salons et les rôles choisis.
+- **Les rôles donnés d'office, si le serveur s'en sert** : ton identifiant et le rôle, pour ne pas te le redonner si tu l'enlèves. Le bot demande alors à Discord la liste des membres et leurs rôles, sans l'enregistrer.
 
 Le bot ne lit pas les messages des salons. Il garde en mémoire, sans les enregistrer, les dernières lignes de son propre journal : si quelqu'un d'autre que le propriétaire du serveur en efface une, il la remet. Les captures de « Lire mon coffre » sont lues puis oubliées, jamais enregistrées.
 
@@ -34,6 +35,7 @@ Rien n'est vendu et rien ne sert à de la publicité.
 | « Ma peine » et « Plans de Larry » | 14 jours sans les ouvrir |
 | « Ma base » | 90 jours sans l'utiliser |
 | Réglages d'un serveur | 30 jours après le départ du bot |
+| Rôles donnés d'office | Jusqu'à ton départ du serveur |
 | Copies de secours | Les 30 dernières, une par jour |
 | Messages des journaux | Jusqu'à ce qu'un responsable les efface |
 
